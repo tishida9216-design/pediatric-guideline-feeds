@@ -1,6 +1,7 @@
 {
 "init": true,
 "seen": [
+"https://www.webuomo.jp/beauty/fes/t/fes-202627fw/5wXtxg/",
 "https://www.webuomo.jp/beauty/fes/t/fes-202627fw/8U9I3A/",
 "https://www.webuomo.jp/beauty/fes/t/fes-202627fw/cE85Sg/",
 "https://www.webuomo.jp/beauty/fes/t/fes-202627fw/i8GdBw/",
@@ -25,6 +26,7 @@
 "https://www.webuomo.jp/culture/tetsugaku/0GfIjQ/",
 "https://www.webuomo.jp/fashion/arihara-tebanasenai/bY6hnw/",
 "https://www.webuomo.jp/fashion/bestbuy/IiRF1Q/",
+"https://www.webuomo.jp/fashion/highbrand/nF0qQQ/",
 "https://www.webuomo.jp/fashion/highbrand/nURxNA/",
 "https://www.webuomo.jp/fashion/matome/-9rYRQ/",
 "https://www.webuomo.jp/fashion/matome/0C8zcg/",
@@ -99,6 +101,7 @@
 "https://www.webuomo.jp/foodie/inada-umaimono/BeEqbA/",
 "https://www.webuomo.jp/life/kouhei-matsushita-first-light/y5wTrA/",
 "https://www.webuomo.jp/life/news/2026-11-27-iTN97A/",
+"https://www.webuomo.jp/life/news/G2VjAg/",
 "https://www.webuomo.jp/life/topic/2026-10-28-tavo/",
 "https://www.webuomo.jp/life/topic/2026-11-25-briefing/",
 "https://www.webuomo.jp/life/topic/L08cOw/",
@@ -106,6 +109,7 @@
 "https://www.webuomo.jp/sneaker/matome/2026-11-18-H7uv9w/",
 "https://www.webuomo.jp/sneaker/matome/2026-11-21-2KvGsQ/",
 "https://www.webuomo.jp/sneaker/matome/HztxmA/",
+"https://www.webuomo.jp/sneaker/matome/sZEMxQ/",
 "https://www.webuomo.jp/sneaker/news/2026-11-10-cKqySQ/",
 "https://www.webuomo.jp/sneaker/news/2026-11-12-AudF4A/",
 "https://www.webuomo.jp/sneaker/news/2026-11-18-N5CPPg/",
@@ -114,6 +118,8 @@
 "https://www.webuomo.jp/sneaker/news/2026-11-20-bCLOJQ/",
 "https://www.webuomo.jp/sneaker/news/2026-11-25-0YL-kA/",
 "https://www.webuomo.jp/sneaker/news/2026-11-26-cTp8QA/",
+"https://www.webuomo.jp/sneaker/news/2026-11-30-AUygNw/",
+"https://www.webuomo.jp/sneaker/news/2026-11-30-zQgVUA/",
 "https://www.webuomo.jp/sneaker/ozawa-mustbuy2/Tp37Ww/",
 "https://www.webuomo.jp/sneaker/ozawa-mustbuy2/tWGECg/",
 "https://www.webuomo.jp/sneaker/ozawa_oshiete/LzPO4w/",
@@ -129,9 +135,45 @@
 "https://www.webuomo.jp/watch/special/a01_cartier2611/",
 "https://www.webuomo.jp/watch/topic/2026-11-02-hamilton/",
 "https://www.webuomo.jp/watch/topic/2026-11-30-casio/",
-"https://www.webuomo.jp/watch/topic/t/2701/LVr2RA/"
+"https://www.webuomo.jp/watch/topic/t/2701/LVr2RA/",
+"https://www.webuomo.jp/watch/topic/t/2701/j_v-DA/"
 ],
 "items": [
+{
+"title": "【ディオール】大人が買うべき冬小物5選。新作「ディオール ダブルアップ」のバッグに薄底スニーカー、トラッドなカシミヤビーニーにも注目",
+"link": "https://www.webuomo.jp/fashion/highbrand/nF0qQQ/",
+"date": "Wed, 02 Dec 2026 23:05:12 +0000"
+},
+{
+"title": "【差がつく大人のコンバース】コラボも新色も全部1万円台。2026年冬に買うべき新作スニーカーまとめ",
+"link": "https://www.webuomo.jp/sneaker/matome/sZEMxQ/",
+"date": "Wed, 02 Dec 2026 23:05:12 +0000"
+},
+{
+"title": "【大人のアディダス オリジナルス】再販分も予約段階から大反響。グリーンレーベル リラクシング別注「SAMBA OG」【12月4日発売】",
+"link": "https://www.webuomo.jp/sneaker/news/2026-11-30-AUygNw/",
+"date": "Wed, 02 Dec 2026 23:05:12 +0000"
+},
+{
+"title": "【メンズシェーバー部門ベスト5】1位は「プロジスタ 6枚刃 シェーバーホルダー（刃付き）」【プロが選んだ大人名品美容フェス】",
+"link": "https://www.webuomo.jp/beauty/fes/t/fes-202627fw/5wXtxg/",
+"date": "Wed, 02 Dec 2026 23:05:12 +0000"
+},
+{
+"title": "【差がつく大人のスーツケース】縦・横2方向に開くフロントオープン仕様で人気No. 1。プロテカ「フレスター EX2」に限定カラー＆新サイズ",
+"link": "https://www.webuomo.jp/life/news/G2VjAg/",
+"date": "Wed, 02 Dec 2026 23:05:12 +0000"
+},
+{
+"title": "【差がつく大人のニューバランス】濃淡をつけた「オリーブ×グレー」が新鮮。ビューティ＆ユース別注の「U983」が買い！",
+"link": "https://www.webuomo.jp/sneaker/news/2026-11-30-zQgVUA/",
+"date": "Wed, 02 Dec 2026 23:05:12 +0000"
+},
+{
+"title": "【カルティエからパテックフィリップまで】最初が時計で、次が服。着こなしの主役になる名品時計7選",
+"link": "https://www.webuomo.jp/watch/topic/t/2701/j_v-DA/",
+"date": "Wed, 02 Dec 2026 23:05:12 +0000"
+},
 {
 "title": "【大人のモンベル】mont-bellでこの冬買うべき「黒の名品」7選。ダウン、防水アウターから隠れ名品の腹巻きまで、やっぱりブラックがいい！",
 "link": "https://www.webuomo.jp/fashion/outdoor/4k04kg/",
@@ -396,41 +438,6 @@
 "title": "人気サロンが考える「大人ヘアの正解」SNAP",
 "link": "https://www.webuomo.jp/uomolist/hair-snap/",
 "date": "Tue, 24 Nov 2026 22:15:13 +0000"
-},
-{
-"title": "【大人が買うべき冬サンダル】「ビルケンシュトック×エトロ」第2弾に注目。名作ボストンとアリゾナがウエスタン調に！",
-"link": "https://www.webuomo.jp/fashion/news/2026-11-18-8_SRvg/",
-"date": "Tue, 24 Nov 2026 22:15:13 +0000"
-},
-{
-"title": "『YOUNG＆FINE うみべのまちでぼくらはなかよしだったか』｜「ご都合主義」な出来事が青春ののびやかな気分とよく似合う【歌人が推す 短いのに、引きずり込まれるマンガ｜枡野浩一】",
-"link": "https://www.webuomo.jp/culture/manga-masuno/bt35Lw/",
-"date": "Mon, 23 Nov 2026 22:09:01 +0000"
-},
-{
-"title": "【差がつく大人の冬スニーカー】ヴェジャの新作「アトラス」は、上質レザーのアウトドア顔",
-"link": "https://www.webuomo.jp/sneaker/news/2026-11-18-N5CPPg/",
-"date": "Mon, 23 Nov 2026 22:09:01 +0000"
-},
-{
-"title": "【「履きやすいレザーブーツ」ランキング】1位は初心者でも選びやすい「マルボー」。おしゃれな大人が新作ファッション小物を本音レビュー【試着フェス®︎ 2026-2027秋冬】",
-"link": "https://www.webuomo.jp/fashion/shichaku/t/202612-2026aw/xWgk8Q/",
-"date": "Mon, 23 Nov 2026 22:09:01 +0000"
-},
-{
-"title": "【大人のザ・ノース・フェイス】名作ダウンが現代的に進化。「パープルレーベル×ジャーナル スタンダード」の別注アウターに注目",
-"link": "https://www.webuomo.jp/fashion/news/2026-11-18-rSio5w/",
-"date": "Mon, 23 Nov 2026 22:09:01 +0000"
-},
-{
-"title": "【差がつく大人のスニーカー】マルジェラ × サロモン、ホカ × マルニ... 2026年冬に買うべき「コラボ・別注」新作まとめ",
-"link": "https://www.webuomo.jp/sneaker/matome/2026-11-18-H7uv9w/",
-"date": "Sun, 22 Nov 2026 22:00:05 +0000"
-},
-{
-"title": "【ワシリー・カンディンスキー】色や形を音楽に見立てると、どうなる？【明日話したくなるアートの小噺／筧菜奈子】",
-"link": "https://www.webuomo.jp/culture/art-kakei/z3EUaA/",
-"date": "Sun, 22 Nov 2026 22:00:05 +0000"
 }
 ]
 }
