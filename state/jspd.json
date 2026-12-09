@@ -16,8 +16,17 @@
   "https://www.jspd.or.jp/recommendation/article17/": "日本小児歯科学会では保隙装置としての統一見解を作成いたしました。(2015年2月)",
   "https://www.jspd.or.jp/recommendation/article04/": "フッ化物の局所応用についての考え方(2011年3月)",
   "https://www.jspd.or.jp/recommendation/article05/": "子ども虐待防止対応ガイドライン(2009年6月)",
-  "https://www.jspd.or.jp/recommendation/article07/": "「食育」推進についての日本小児歯科学会からの提言(2007年5月)"
+  "https://www.jspd.or.jp/recommendation/article07/": "「食育」推進についての日本小児歯科学会からの提言(2007年5月)",
+  "https://www.jspd.or.jp/recommendation/pdf/guideline_202503.pdf?202612": "乳歯と幼若永久歯の小窩裂溝塡塞ガイドライン公開しました。(2025年3月)"
  },
- "items": [],
+ "items": [
+  {
+   "title": "【日本小児歯科学会】乳歯と幼若永久歯の小窩裂溝塡塞ガイドライン公開しました。(2025年3月)",
+   "url": "https://www.jspd.or.jp/recommendation/pdf/guideline_202503.pdf?202612",
+   "site": "日本小児歯科学会",
+   "page": "https://www.jspd.or.jp/recommendation/",
+   "date": "Wed, 09 Dec 2026 22:30:35 +0000"
+  }
+ ],
  "init": true
 }
