@@ -17,8 +17,17 @@
   "https://www.jsaweb.jp/uploads/files/%E8%A1%A810_%E6%A4%9C%E6%9F%BB%E8%AA%AC%E6%98%8E%E3%83%BB%E5%90%8C%E6%84%8F%E6%9B%B8%E3%83%91%E3%83%83%E3%83%81%E3%83%86%E3%82%B9%E3%83%88%28P24%29.pdf": "[参考資料]ダウンロードしてご活用ください 表4 _検査説明・同意書皮膚テスト(P9) 表6 _判定用紙皮膚テスト(P12) 表9 _皮内テスト記録用紙(P20) 表10 _検査説明・同意書ﾊﾟｯﾁﾃｽﾄ(P24) 表11 _判定用紙パッチテスト(P27)",
   "https://www.jsaweb.jp/uploads/files/%E8%A1%A811_%E5%88%A4%E5%AE%9A%E7%94%A8%E7%B4%99%E3%83%91%E3%83%83%E3%83%81%E3%83%86%E3%82%B9%E3%83%88%28P27%29.pdf": "[参考資料]ダウンロードしてご活用ください 表4 _検査説明・同意書皮膚テスト(P9) 表6 _判定用紙皮膚テスト(P12) 表9 _皮内テスト記録用紙(P20) 表10 _検査説明・同意書ﾊﾟｯﾁﾃｽﾄ(P24) 表11 _判定用紙パッチテスト(P27)",
   "http://www.adobe.com/jp/products/acrobat/readstep2.html": "HOME > 学会誌・ガイドライン > ガイドライン・その他刊行物 ガイドライン・その他刊行物 更新日時：2026年10月30日 学会刊行物の転載許諾申請方法 日本アレルギー学会作成のガイドライン出版物 アレルギー総合ガイドライン2022 監修：足立雄一 作成：一般社団法人日本アレルギー学会 編集・",
-  "https://www.jsaweb.jp/modules/about/index.php?content_id=81": "学会見解"
+  "https://www.jsaweb.jp/modules/about/index.php?content_id=81": "学会見解",
+  "https://jsa76.umin.jp/": "SUB MENU 和文誌「アレルギー」 英文誌「Allergology International」 ガイドライン・その他刊行物 学会刊行物の転載許諾申請方法 アレルギー学用語集 "
  },
- "items": [],
+ "items": [
+  {
+   "title": "【日本アレルギー学会】SUB MENU 和文誌「アレルギー」 英文誌「Allergology International」 ガイドライン・その他刊行物 学会刊行物の転載許諾申請方法 アレルギー学用語集 ",
+   "url": "https://jsa76.umin.jp/",
+   "site": "日本アレルギー学会",
+   "page": "https://www.jsaweb.jp/modules/journal/index.php?content_id=4",
+   "date": "Tue, 15 Dec 2026 22:34:35 +0000"
+  }
+ ],
  "init": true
 }
