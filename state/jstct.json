@@ -90,8 +90,17 @@
   "https://www.jstct.or.jp/uploads/files/guideline/01_06_06_sos_ta-tma02n.pdf": "SOS/TA-TMA 第2版（2022年1月）",
   "https://www.jstct.or.jp/uploads/files/guideline/01_06_06_sos_ta-tma.pdf": "第1版（2017年9月）",
   "https://www.jstct.or.jp/uploads/files/guideline/04_01_ltfu.pdf": "移植後長期フォローアップ（2017年3月）",
-  "https://www.jstct.or.jp/uploads/files/guideline/oral.pdf": "造血細胞移植患者の口腔内管理に関する指針（2022年11月）"
+  "https://www.jstct.or.jp/uploads/files/guideline/oral.pdf": "造血細胞移植患者の口腔内管理に関する指針（2022年11月）",
+  "https://www.jstct.or.jp/uploads/files/guideline/03_09_atll02.pdf": "成人T細胞性白血病・リンパ腫 第2版（2026年12月）"
  },
- "items": [],
+ "items": [
+  {
+   "title": "【日本造血・免疫細胞療法学会】成人T細胞性白血病・リンパ腫 第2版（2026年12月）",
+   "url": "https://www.jstct.or.jp/uploads/files/guideline/03_09_atll02.pdf",
+   "site": "日本造血・免疫細胞療法学会",
+   "page": "https://www.jstct.or.jp/modules/guideline/",
+   "date": "Thu, 17 Dec 2026 01:50:14 +0000"
+  }
+ ],
  "init": true
 }
