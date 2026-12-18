@@ -83,9 +83,25 @@
   "https://jspu.jp/download/guideline/2019jspu_pub.pdf?1797374216": "第28回学術集会 パブリックコメントへの回答 [PDF:147KB]",
   "https://jspu.jp/download/guideline/1204_28_2019.pdf?1797374216": "小児先天性水腎症 （腎盂尿管移行部通過障害以外） 診療手引き 2019 [PDF:9.36MB]",
   "https://jspu.jp/download/guideline/2019jspu_pub.pdf?1797472217": "第28回学術集会 パブリックコメントへの回答 [PDF:147KB]",
-  "https://jspu.jp/download/guideline/1204_28_2019.pdf?1797472217": "小児先天性水腎症 （腎盂尿管移行部通過障害以外） 診療手引き 2019 [PDF:9.36MB]"
+  "https://jspu.jp/download/guideline/1204_28_2019.pdf?1797472217": "小児先天性水腎症 （腎盂尿管移行部通過障害以外） 診療手引き 2019 [PDF:9.36MB]",
+  "https://jspu.jp/download/guideline/2019jspu_pub.pdf?1797554572": "第28回学術集会 パブリックコメントへの回答 [PDF:147KB]",
+  "https://jspu.jp/download/guideline/1204_28_2019.pdf?1797554572": "小児先天性水腎症 （腎盂尿管移行部通過障害以外） 診療手引き 2019 [PDF:9.36MB]"
  },
  "items": [
+  {
+   "title": "【日本小児泌尿器科学会】小児先天性水腎症 （腎盂尿管移行部通過障害以外） 診療手引き 2019 [PDF:9.36MB]",
+   "url": "https://jspu.jp/download/guideline/1204_28_2019.pdf?1797554572",
+   "site": "日本小児泌尿器科学会",
+   "page": "https://jspu.jp/ippan_32.html",
+   "date": "Fri, 18 Dec 2026 00:42:52 +0000"
+  },
+  {
+   "title": "【日本小児泌尿器科学会】第28回学術集会 パブリックコメントへの回答 [PDF:147KB]",
+   "url": "https://jspu.jp/download/guideline/2019jspu_pub.pdf?1797554572",
+   "site": "日本小児泌尿器科学会",
+   "page": "https://jspu.jp/ippan_32.html",
+   "date": "Fri, 18 Dec 2026 00:42:52 +0000"
+  },
   {
    "title": "【日本小児泌尿器科学会】小児先天性水腎症 （腎盂尿管移行部通過障害以外） 診療手引き 2019 [PDF:9.36MB]",
    "url": "https://jspu.jp/download/guideline/1204_28_2019.pdf?1797472217",
@@ -491,20 +507,6 @@
    "site": "日本小児泌尿器科学会",
    "page": "https://jspu.jp/ippan_32.html",
    "date": "Wed, 18 Nov 2026 22:06:50 +0000"
-  },
-  {
-   "title": "【日本小児泌尿器科学会】小児先天性水腎症 （腎盂尿管移行部通過障害以外） 診療手引き 2019 [PDF:9.36MB]",
-   "url": "https://jspu.jp/download/guideline/1204_28_2019.pdf?1794953434",
-   "site": "日本小児泌尿器科学会",
-   "page": "https://jspu.jp/ippan_32.html",
-   "date": "Tue, 17 Nov 2026 22:10:35 +0000"
-  },
-  {
-   "title": "【日本小児泌尿器科学会】第28回学術集会 パブリックコメントへの回答 [PDF:147KB]",
-   "url": "https://jspu.jp/download/guideline/2019jspu_pub.pdf?1794953434",
-   "site": "日本小児泌尿器科学会",
-   "page": "https://jspu.jp/ippan_32.html",
-   "date": "Tue, 17 Nov 2026 22:10:35 +0000"
   }
  ],
  "init": true
