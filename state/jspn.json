@@ -34,9 +34,25 @@
   "https://jspn.sakura.ne.jp/guideline/pdf/20120620_06.pdf": "学校検尿のすべて 平成23年度改訂について（2012/6/15）",
   "https://jspn.sakura.ne.jp/guideline/pdf/20120620_01.pdf": "学校検尿のすべて 指導区分の変更（2011年度）",
   "https://theipna.org/resources/guidelines/": "IPNA guideline",
-  "https://www.tokyo-igakusha.co.jp/b/show/b/1992.html": "志賀毒素産生大腸菌による溶血性尿毒症症候群の診療ガイドライン（2026）"
+  "https://www.tokyo-igakusha.co.jp/b/show/b/1992.html": "志賀毒素産生大腸菌による溶血性尿毒症症候群の診療ガイドライン（2026）",
+  "https://jspn.sakura.ne.jp/guideline/pdf/stec-hus-gl-cq.pdf": "STEC-HUS_GL_付録_CQ検索式",
+  "https://jspn.sakura.ne.jp/guideline/pdf/stec-hus-gl2026-cq-grade.pdf": "STEC-HUS_GL2026_付録_CQ1-7_GRADE評価・EtD"
  },
  "items": [
+  {
+   "title": "【日本小児腎臓病学会】STEC-HUS_GL2026_付録_CQ1-7_GRADE評価・EtD",
+   "url": "https://jspn.sakura.ne.jp/guideline/pdf/stec-hus-gl2026-cq-grade.pdf",
+   "site": "日本小児腎臓病学会",
+   "page": "https://jspn.sakura.ne.jp/guideline/",
+   "date": "Thu, 24 Dec 2026 01:32:21 +0000"
+  },
+  {
+   "title": "【日本小児腎臓病学会】STEC-HUS_GL_付録_CQ検索式",
+   "url": "https://jspn.sakura.ne.jp/guideline/pdf/stec-hus-gl-cq.pdf",
+   "site": "日本小児腎臓病学会",
+   "page": "https://jspn.sakura.ne.jp/guideline/",
+   "date": "Thu, 24 Dec 2026 01:32:21 +0000"
+  },
   {
    "title": "【日本小児腎臓病学会】志賀毒素産生大腸菌による溶血性尿毒症症候群の診療ガイドライン（2026）",
    "url": "https://www.tokyo-igakusha.co.jp/b/show/b/1992.html",

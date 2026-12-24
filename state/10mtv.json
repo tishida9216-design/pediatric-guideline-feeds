@@ -57,6 +57,7 @@
 "https://10mtv.jp/pc/content/detail.php?movie_id=6429",
 "https://10mtv.jp/pc/content/detail.php?movie_id=6430",
 "https://10mtv.jp/pc/content/detail.php?movie_id=6431",
+"https://10mtv.jp/pc/content/detail.php?movie_id=6432",
 "https://10mtv.jp/pc/content/detail.php?movie_id=6438",
 "https://10mtv.jp/pc/content/detail.php?movie_id=6439",
 "https://10mtv.jp/pc/content/detail.php?movie_id=6440",
@@ -65,6 +66,11 @@
 "https://10mtv.jp/pc/content/detail.php?movie_id=6453"
 ],
 "items": [
+{
+"title": "意外と知らない「啓蒙思想」とユダヤ教の関係…フランス革命時代以降のユダヤ世界のさらなる多様化の真相",
+"link": "https://10mtv.jp/pc/content/detail.php?movie_id=6432",
+"date": "Thu, 24 Dec 2026 01:32:59 +0000"
+},
 {
 "title": "ホモ・サピエンス最大の文化は日本では武士道、ヨーロッパでは騎士道…宗教心が生み出した2つの文化の深い共通性",
 "link": "https://10mtv.jp/pc/content/detail.php?movie_id=6423",
@@ -358,11 +364,6 @@
 {
 "title": "フレイル・サイクルは回り出したら抜けられない!?負のスパイラルへの対処法",
 "link": "https://10mtv.jp/pc/content/detail.php?movie_id=6377",
-"date": "Sun, 15 Nov 2026 12:21:58 +0000"
-},
-{
-"title": "認知症予防にはどんな食事がいいのか？鍵はビタミンDの充足",
-"link": "https://10mtv.jp/pc/content/detail.php?movie_id=6376",
 "date": "Sun, 15 Nov 2026 12:21:58 +0000"
 }
 ]
